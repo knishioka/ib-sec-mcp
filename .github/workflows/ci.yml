@@ -50,3 +50,5 @@ jobs:
           enable-cache: true
       - run: uv sync --extra dev --extra mcp
       - run: uv run pytest --cov=ib_sec_mcp --cov-report=xml --cov-report=term-missing
+        env:
+          FASTMCP_MCP_CAMELCASE_COMPAT: "false"
