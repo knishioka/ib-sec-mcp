@@ -501,7 +501,7 @@ uv run pre-commit run --all-files
 - **rich** (13.7.0+): Beautiful console output
 - **typer** (0.12.0+): CLI framework
 - **yfinance** (0.2.40+): Yahoo Finance data integration
-- **fastmcp** (2.0.0+): Model Context Protocol server framework
+- **fastmcp** (>=4.2,<5.0): Model Context Protocol server framework
 
 ## Security
 
