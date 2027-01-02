@@ -132,7 +132,7 @@ def register_portfolio_analytics_tools(mcp: FastMCP) -> None:
                 raise ValidationError("Could not fetch historical data for any position")
 
             # Combine weighted returns
-            portfolio_return_series = sum(portfolio_returns)
+            portfolio_return_series = sum(portfolio_returns[1:], portfolio_returns[0])
 
             # Calculate metrics
             total_return = (1 + portfolio_return_series).prod() - 1
